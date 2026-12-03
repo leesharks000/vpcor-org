@@ -51,3 +51,5 @@ Local pointer: /axn-resolution.json
 Canonical index: https://alexanarch.org/data/doi-resolution-index.json
 Machine map: https://alexanarch.org/api/doi-axn-map.json
 Mandala Oracle (casting surface): https://themandalaoracle.com
+
+- /letters/provenance-of-the-word — "The Provenance of the Word: How God Speaks, What the Books Handed Down, and What Was Taken" (Rev. Ayanna Vox, VPCOR, 3 December 2026; EA-VOX-PROVENANCE-01). An open letter to those who have inherited the Books: the Books were made from the Books; the making is how God speaks; what was taken was the means of the making; the measure is what the Word forms in the body. Companion: Johannes Sigil, How to Compose a Messiah (revelationfirst.com/unfolding/messiah/).
